@@ -1,0 +1,5 @@
+{
+  "name": "shopping-cart-frontend",
+  "private": true,
+  "scripts": { "dev": "vite" }
+}
